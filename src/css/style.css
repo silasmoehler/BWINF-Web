@@ -1,0 +1,166 @@
+/* Fonts */
+
+@font-face {
+    font-family: 'Inter';
+    src: url("https://media.silasmoehler.com/fonts/Inter/Inter-VariableFont_opsz,wght.woff2"), format("woff2"),
+         sans-serif;
+}
+
+/* Color Variables */
+
+:root {
+    --system: #19192E;
+    --system-secondary: #15153d;
+    --system-tertiary: #aba9a9;
+    --background: #FEFEFE;
+    --background-secondary: #f3f1f1;
+    --link: #4262ab;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --system: #19192E;
+        --system-secondary: #15153d;
+        --system-tertiary: #aba9a9;
+        --background: #FEFEFE;
+        --background-secondary: #f3f1f1;
+        --link: #4262ab;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --system: #F4FAFE;
+        --system-secondary: #e5f3fc;
+        --system-tertiary: #6f6f6f;
+        --background: #131322;
+        --background-secondary: #32323e;
+        --link: #94b2f9;
+    }
+}
+
+/* Elements */
+
+* {
+    margin: 0;
+}
+
+body {
+    /* Layout */
+    min-height: 100dvh;
+    display: flex;
+    padding: 25px 20px;
+    gap: 20px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+
+    /* Style */
+    background: var(--background);
+
+    @media (max-width: 768px) {
+        align-items: center;
+    }
+}
+
+@media (min-width: 550px) {
+    body {
+        all: unset;
+        
+        /* Layout */
+        display: flex;
+        padding: 50px 80px;
+        gap: 20px;
+        flex-direction: row;
+        justify-content: center;
+
+        /* Style */
+        background: var(--background);
+    }
+}
+
+h1 {
+    /* Layout */
+    align-self: stretch;
+
+    /* Style */
+    color: var(--system);
+    font-family: 'Inter';
+    font-size: 2rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+h2 {
+    /* Layout */
+    align-self: stretch;
+
+    /* Style */
+    color: var(--system);
+    font-family: 'Inter';
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+h3 {
+    /* Layout */
+    align-self: stretch;
+
+    /* Style */
+    color: var(--system);
+    font-family: 'Inter';
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+p {
+    /* Layout */
+    align-self: stretch;
+
+    /* Style */
+    color: var(--system);
+    font-family: 'Inter';
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+a {
+    /* Other */
+    all: unset;
+
+    /* Style */
+    color: var(--link);
+    cursor: default;
+    font-family: 'Inter';
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+a:hover {
+    color: var(--system-secondary);
+    cursor: pointer;
+}
+
+button {
+    /* Layout */
+    all: unset;
+}
+
+.island {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 10px;
+    gap: 15px;
+    border-radius: 10px;
+    background: transparent;
+    border: var(--system-tertiary) solid 1px;
+}
