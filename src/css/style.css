@@ -9,37 +9,34 @@
 /* Color Variables */
 
 :root {
-    --system: #19192E;
-    --system-secondary: #15153d;
-    --system-tertiary: #aba9a9;
-    --background: #FEFEFE;
-    --background-secondary: #f3f1f1;
-    --link: #4262ab;
+    --system: #181818;
+    --system-secondary: #5a5a5a;
+    --system-tertiary: #a3a3a3;
+    --link: #15537f;
+    --background: #fdfeff;
 }
 
 @media (prefers-color-scheme: light) {
     :root {
-        --system: #19192E;
-        --system-secondary: #15153d;
-        --system-tertiary: #aba9a9;
-        --background: #FEFEFE;
-        --background-secondary: #f3f1f1;
-        --link: #4262ab;
+        --system: #181818;
+        --system-secondary: #5a5a5a;
+        --system-tertiary: #a3a3a3;
+        --link: #15537f;
+        --background: #fdfeff;
     }
 }
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --system: #F4FAFE;
-        --system-secondary: #e5f3fc;
-        --system-tertiary: #6f6f6f;
-        --background: #131322;
-        --background-secondary: #32323e;
-        --link: #94b2f9;
+        --system: #f6faff;
+        --system-secondary: #ededee;
+        --system-tertiary: #c6c6c6;
+        --link: #82b4d7;
+        --background: #0c0f14;
     }
 }
 
-/* Elements */
+/* Element */
 
 * {
     margin: 0;
@@ -54,7 +51,8 @@ body {
     flex-direction: row;
     justify-content: center;
     align-items: flex-start;
-
+    box-sizing: border-box;
+    
     /* Style */
     background: var(--background);
 
@@ -63,25 +61,9 @@ body {
     }
 }
 
-@media (min-width: 550px) {
-    body {
-        all: unset;
-        
-        /* Layout */
-        display: flex;
-        padding: 50px 80px;
-        gap: 20px;
-        flex-direction: row;
-        justify-content: center;
-
-        /* Style */
-        background: var(--background);
-    }
-}
-
 h1 {
     /* Layout */
-    align-self: stretch;
+    margin: 6px 0 0 0;
 
     /* Style */
     color: var(--system);
@@ -119,9 +101,6 @@ h3 {
 }
 
 p {
-    /* Layout */
-    align-self: stretch;
-
     /* Style */
     color: var(--system);
     font-family: 'Inter';
@@ -132,17 +111,17 @@ p {
 }
 
 a {
-    /* Other */
-    all: unset;
-
-    /* Style */
-    color: var(--link);
-    cursor: default;
+    /* Layout */
+    width: fit-content;
+    /* Typography */
     font-family: 'Inter';
     font-size: 0.75rem;
     font-style: normal;
     font-weight: 400;
-    line-height: normal;
+    text-decoration: none;
+    /* Style */
+    color: var(--link);
+    cursor: default;
 }
 
 a:hover {
@@ -150,17 +129,20 @@ a:hover {
     cursor: pointer;
 }
 
-button {
-    /* Layout */
-    all: unset;
-}
+/* Class */
 
 .island {
+    /* Layout */
     display: flex;
     flex-direction: column;
     padding: 10px 10px;
     gap: 15px;
-    border-radius: 10px;
+    border-radius: 20px;
+    /* Style */
     background: transparent;
     border: var(--system-tertiary) solid 1px;
+}
+
+.secondary {
+    color: var(--system-secondary);
 }
