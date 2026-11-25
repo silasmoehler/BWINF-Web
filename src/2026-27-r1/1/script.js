@@ -102,7 +102,15 @@ let wordlistName = "Standard";
 let systemTheme = "light";
 
 localStorage.getItem('theme') ? console.log('Loaded theme from previous session') : localStorage.setItem('theme', 'system')
-localStorage.getItem('lang') ? console.log('Loaded language from previous session') : localStorage.setItem('lang', 'german') // Selects browser preference on the online version
+if (localStorage.getItem('lang')) {
+    console.log('Loaded language from previous session');
+} else {
+    if (navigator.languages.includes('de') || navigator.language === ('de') || navigator.languages.includes('de-DE') || navigator.language === ('de-DE')) {
+        localStorage.setItem('lang', 'german');
+    } else {
+        localStorage.setItem('lang', 'english');
+    };
+};
 localStorage.getItem('hc') ? console.log('Loaded higher contrasts option from previous session') : localStorage.setItem('hc', 'false')
 
 async function runSearch() {
@@ -537,7 +545,11 @@ function buildSettings() {
     });
     settingsButtonReset.addEventListener('click', () => {
         localStorage.setItem('theme', 'system');
-        localStorage.setItem('lang', 'german');
+        if (navigator.languages.includes('de') || navigator.language === ('de') || navigator.languages.includes('de-DE') || navigator.language === ('de-DE')) {
+            localStorage.setItem('lang', 'german');
+        } else {
+            localStorage.setItem('lang', 'english');
+        };
         localStorage.setItem('hc', 'false');
         updateSettingsUI();
         updateTheme();
