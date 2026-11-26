@@ -1,7 +1,7 @@
 // Translations
 const translations = {
     german: {
-        title: 'BWINF Home',
+        title: 'BWINF Startseite',
         footer_p: 'Entwickelt mit ❤️ von Silas Möhler',
         back: 'Zurück',
         err_h1: 'Lade App...',

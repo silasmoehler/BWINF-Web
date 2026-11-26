@@ -1,7 +1,7 @@
 // Translations
 const translations = {
     german: {
-        title: 'Rechtliches',
+        title: 'BWINF Rechtliches',
         footer_p: 'Entwickelt mit ❤️ von Silas Möhler',
         back: 'Zurück',
         err_h1: 'Lade App...',
@@ -27,9 +27,20 @@ const translations = {
         settings_setting_p_2: 'Erhöhte Kontraste',
         settings_setting_p_3: 'Sprache',
         settings_btn: 'Zurücksetzen',
+        init_h1: 'Rechliches',
+        init_p: 'Folgende Angaben beziehen sich auf alle öffentlichen Webseiten unter der Subomain "bwinf" der Domain "silasmoehler.me".',
+        init_h2_1: 'Verantwortlicher',
+        init_h2_1_p: 'Silas Möhler',
+        init_h2_1_a: 'E-Mail:',
+        external: 'Extern:',
+        init_h2_2: 'Datenschutz',
+        init_h2_3: 'Credits',
+        init_h2_3_p: 'Dieses Projekt verwendet die Schriftart **Inter** (© Rasmus Andersson, lizenziert unter der SIL Open Font License 1.1) sowie Icons aus den **Google Material Symbols** (© Google LLC, lizenziert unter der Apache License 2.0).',
+        init_a: 'Impressum',
+        init_a_2: 'Datenschutzerklärung',
     },
     english: {
-        title: 'Legal',
+        title: 'BWINF Legal',
         footer_p: 'Developed with ❤️ by Silas Möhler',
         back: 'Go back',
         err_h1: 'Loading app...',
@@ -55,6 +66,17 @@ const translations = {
         settings_setting_p_2: 'Increased contrast',
         settings_setting_p_3: 'Language',
         settings_btn: 'Reset to default',
+        init_h1: 'Legal',
+        init_p: 'The following information applies to all public webpages under the "bwinf" subdomain of the "silasmoehler.me" domain.',
+        init_h2_1: 'Person responsible',
+        init_h2_1_p: 'Silas Möhler',
+        init_h2_1_a: 'E-mail:',
+        external: 'External:',
+        init_h2_2: 'Privacy',
+        init_h2_3: 'Credits',
+        init_h2_3_p: '',
+        init_a: 'Legal Notice',
+        init_a_2: 'Privacy Policy',
     },
 };
 
@@ -423,19 +445,16 @@ const scInit = `
 <div class="island">
     <h1 data-i18n="init_h1">Rechliches</h1>
     <p data-i18n="init_p" class="secondary">Folgende Angaben beziehen sich auf alle öffentlichen Webseiten unter der Subomain "bwinf" der Domain "silasmoehler.me".</p>
-    <h2 data-i18n="init_responsible">Verantwortlicher</h2>
-    <p data-i18n="init_name">Silas Möhler</p>
-    <p>E-Mail: <a href="mailto:hello@silasmoehler.me">hello@silasmoehler.me</a></p>
-    <p><span data-i18n="external">Extern:</span> <a href="https://silasmoehler.me/legal/bwinf/legal-notice">Impressum</a></p>
-    <h2>Datenschutz</h2>
-    <p>Extern: <a href="https://silasmoehler.me/legal/bwinf/privacy">Datenschutzerklärung</a></p>
-    <h2>Credits</h2>
-    <p class="secondary">Dieses Projekt verwendet die Schriftart <span class="primary strong">Inter</span> (© Rasmus Andersson, lizenziert unter der SIL Open Font License 1.1) sowie Icons aus den <span class="primary strong">Google Material Symbols</span> (© Google LLC, lizenziert unter der Apache License 2.0).</p>
+    <h2 data-i18n="init_h2_1">Verantwortlicher</h2>
+    <p data-i18n="init_h2_1_p">Silas Möhler</p>
+    <p><span data-i18n="init_h2_1_a">E-Mail:</span> <a href="mailto:hello@silasmoehler.me">hello@silasmoehler.me</a></p>
+    <p><span data-i18n="external">Extern:</span> <a data-i18n="init_a" href="https://silasmoehler.me/legal/bwinf/legal-notice">Impressum</a></p>
+    <h2 data-i18n="init_h2_2">Datenschutz</h2>
+    <p><span data-i18n="external">Extern:</span> <a data-i18n="init_a_2" href="https://silasmoehler.me/legal/bwinf/privacy">Datenschutzerklärung</a></p>
+    <h2 data-i18n="init_h2_3">Credits</h2>
+    <p data-i18n="init_h2_3_p" class="secondary">Dieses Projekt verwendet die Schriftart **Inter** (© Rasmus Andersson, lizenziert unter der SIL Open Font License 1.1) sowie Icons aus den **Google Material Symbols** (© Google LLC, lizenziert unter der Apache License 2.0).</p>
     <a href="https://openfontlicense.org/documents/OFL.txt">Open Font License (1.1)</a>
     <a href="https://www.apache.org/licenses/LICENSE-2.0.txt">Apache License (2.0)</a>
-    <div class="action-div">
-        <a data-i18n="top-btn" class="button-secondary" href="#top">Zurück nach oben</a>
-    </div>
 </div>
 `;
 
