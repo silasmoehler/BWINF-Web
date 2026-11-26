@@ -16,6 +16,10 @@ const translations = {
         nav_hub_h2_2: 'Extern',
         nav_hub_a_4: 'BWINF - Webseite',
         nav_hub_a_5: 'Silas Möhler - Webseite',
+        nav_hub_h2_3: 'Mehr',
+        nav_hub_a_6: 'Startseite',
+        nav_hub_a_7: 'Dokumentation',
+        nav_hub_a_8: 'Rechtliches',
         settings_h1: 'Einstellungen',
         settings_p: 'Passen Sie Ihr App-Erlebnis individuell an.',
         settings_h2: 'Darstellung',
@@ -54,6 +58,10 @@ const translations = {
         nav_hub_h2_2: 'External',
         nav_hub_a_4: 'BWINF - Website',
         nav_hub_a_5: 'Silas Möhler - Website',
+        nav_hub_h2_3: 'More',
+        nav_hub_a_6: 'Home',
+        nav_hub_a_7: 'Documentation',
+        nav_hub_a_8: 'Legal',
         settings_h1: 'Settings',
         settings_p: 'Customize your app experience.',
         settings_h2: 'Display',
@@ -789,44 +797,6 @@ const scInit = `
         </label>
         <button data-i18n="init_btn" id="run-search" class="button-primary">Lösungen suchen</button>
     </div>
-</div>
-`;
-
-const scApps = `
-<!-- Scene apps -->
-<div class="island">
-    <h1>Navigation Hub</h1>
-    <p class="secondary">Liste an allen wichtigen Unterseiten der App</p>
-    <h2>Aufgaben</h2>
-    <p class="disabled">Aufgabe 1 - Kreuzwortkreuze</p>
-    <a href="../../aufgabe-3/src/index.html">Aufgabe 3 - Spielshow</p>
-    <a href="../../aufgabe-4/src/index.html">Aufgabe 4 - Pétanque</a>
-    <h2>Weiteres</h2>
-    <a class="disabled">Startseite</a>
-    <a class="disabled">Dokumentation</a>
-    <a href="https://bwinf.silasmoehler.me/2026-27-r1/legal">Rechtliches & Lizenzen</a>
-    <h2>Extern</h2>
-    <a href="https://bwinf.de">BWINF - Website</a>
-    <a href="https://silasmoehler.me">Silas Möhler - Website</a>
-</div>
-`;
-
-const scSettings = `
-<!-- Scene apps -->
-<div class="island">
-    <h1>Navigation Hub</h1>
-    <p class="secondary">Liste an allen wichtigen Unterseiten der App</p>
-    <h2>Aufgaben</h2>
-    <p class="disabled">Aufgabe 1 - Kreuzwortkreuze</p>
-    <a href="../../aufgabe-3/src/index.html">Aufgabe 3 - Spielshow</p>
-        <a href="../../aufgabe-4/src/index.html">Aufgabe 4 - Pétanque</a>
-        <h2>Weiteres</h2>
-        <a class="disabled">Startseite</a>
-        <a class="disabled">Dokumentation</a>
-        <a href="https://bwinf.silasmoehler.me/2026-27-r1/legal">Rechtliches & Lizenzen</a>
-        <h2>Extern</h2>
-        <a href="https://bwinf.de">BWINF - Website</a>
-        <a href="https://silasmoehler.me">Silas Möhler - Website</a>
 </div>
 `;
 
