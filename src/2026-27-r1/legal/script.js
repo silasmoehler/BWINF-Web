@@ -74,7 +74,7 @@ const translations = {
         external: 'External:',
         init_h2_2: 'Privacy',
         init_h2_3: 'Credits',
-        init_h2_3_p: '',
+        init_h2_3_p: 'This project uses the **Inter** font (© Rasmus Andersson, licensed under the SIL Open Font License 1.1) as well as icons from **Google Material Symbols** (© Google LLC, licensed under the Apache License 2.0).',
         init_a: 'Legal Notice',
         init_a_2: 'Privacy Policy',
     },
