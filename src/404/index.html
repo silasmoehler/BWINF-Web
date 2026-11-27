@@ -5,19 +5,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>404</title>
-    <link rel="stylesheet" href="../style.css">
     <link rel="icon" href="https://media.silasmoehler.com/bwinf/icons/icon.svg" type="image/svg+xml">
     <link rel="icon" href="https://media.silasmoehler.com/bwinf/icons/icon-32.png" sizes="32x32">
     <link rel="icon" href="https://media.silasmoehler.com/bwinf/icons/icon-16.png" sizes="16x16">
     <link rel="apple-touch-icon" href="https://media.silasmoehler.com/bwinf/icons/apple-touch-icon.png">
+    <!-- Dependencies -->
+    <script src="../script.js" defer></script>
+    <link rel="stylesheet" href="../style.css" />
 </head>
 
 <body>
-    <div class="island">
-        <h1>Seite nicht gefunden</h1>
-        <p>Die angefragte Seite wurde nicht gefunden.</p>
-        <a href="https://bwinf.silasmoehler.me">-> Zur Hauptseite</a>
+    <div id="page">
+        <div class="island">
+            <h1 data-i18n="err_h1">Seite nicht gefunden</h1>
+            <p data-i18n="err_p">Die angefragte Seite wurde nicht gefunden. Möglicherweise wurde sie verschoben oder gelöscht.</p>
+            <div class="action-div">
+                <a data-i18n="err_a" class="button-primary" href="https://bwinf.silasmoehler.me">Hauptseite</a>
+            </div>
+        </div>
     </div>
+    <footer>
+        <p data-i18n="footer_p" style="text-align: center" class="secondary">Entwickelt mit ❤️ von Silas
+            Möhler</p>
+    </footer>
 </body>
 
 </html>

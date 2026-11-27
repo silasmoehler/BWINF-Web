@@ -190,14 +190,11 @@ label {
     /* Layout */
     padding: 3px 10px;
     /* Style */
+    cursor: pointer;
     border-radius: 9999px;
     border: 1px solid var(--system);
     color: var(--inverted-system);
     background: var(--inverted-background);
-}
-
-.button-primary {
-    cursor: pointer;
 }
 
 .button-secondary {

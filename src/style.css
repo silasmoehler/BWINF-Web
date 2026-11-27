@@ -15,6 +15,8 @@
     --system-stroke: #a3a3a3;
     --link: #15537f;
     --background: #fdfeff;
+    --inverted-system: #f6faff;
+    --inverted-background: #0c0f14;
 }
 
 @media (prefers-color-scheme: light) {
@@ -24,6 +26,8 @@
         --system-stroke: #a3a3a3;
         --link: #15537f;
         --background: #fdfeff;
+        --inverted-system: #f6faff;
+        --inverted-background: #0c0f14;
     }
 }
 
@@ -35,6 +39,8 @@
         --system-stroke: #9b9b9b;
         --link: #82b4d7;
         --background: #0c0f14;
+        --inverted-system: #181818;
+        --inverted-background: #fdfeff;
     }
 }
 
@@ -119,11 +125,6 @@ a {
     text-decoration: none;
     /* Style */
     color: var(--link);
-    cursor: default;
-}
-
-a:hover {
-    color: var(--system-secondary);
     cursor: pointer;
 }
 
@@ -185,6 +186,23 @@ footer > p {
     padding: 0 10px;
     /* Style */
     color: var(--system);
+}
+
+.button-primary {
+    /* Typography */
+    text-align: center;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    /* Layout */
+    padding: 3px 10px;
+    /* Style */
+    cursor: pointer;
+    border-radius: 9999px;
+    border: 1px solid var(--system);
+    color: var(--inverted-system);
+    background: var(--inverted-background);
 }
 
 .button-secondary {
