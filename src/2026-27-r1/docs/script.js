@@ -123,21 +123,21 @@ function buildPDF() {
     buildHeaderPDF();
     if (pdfID === 1) {
         if (localStorage.getItem('lang') === 'german') {
-            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/dokumentation-1.pdf" type="application/pdf">Couldn't load PDF. Check your browser version or try again.</object>`;
+            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/dokumentation-1.pdf" type="application/pdf"><p>Your browser does not support this view. Please open the PDF externally using the button located at the top right, next to the close button.</p></object>`;
         } else {
-            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/documentation-1.pdf" type="application/pdf">Couldn't load PDF. Check your browser version or try again.</object>`;
+            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/documentation-1.pdf" type="application/pdf"><p>Your browser does not support this view. Please open the PDF externally using the button located at the top right, next to the close button.</p></object>`;
         };
     } else if (pdfID === 3) {
         if (localStorage.getItem('lang') === 'german') {
-            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/dokumentation-3.pdf" type="application/pdf">Couldn't load PDF. Check your browser version or try again.</object>`;
+            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/dokumentation-3.pdf" type="application/pdf"><p>Your browser does not support this view. Please open the PDF externally using the button located at the top right, next to the close button.</p></object>`;
         } else {
-            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/documentation-3.pdf" type="application/pdf">Couldn't load PDF. Check your browser version or try again.</object>`;
+            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/documentation-3.pdf" type="application/pdf"><p>Your browser does not support this view. Please open the PDF externally using the button located at the top right, next to the close button.</p></object>`;
         };
     } else if (pdfID = 4) {
         if (localStorage.getItem('lang') === 'german') {
-            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/dokumentation-4.pdf" type="application/pdf">Couldn't load PDF. Check your browser version or try again.</object>`;
+            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/dokumentation-4.pdf" type="application/pdf"><p>Your browser does not support this view. Please open the PDF externally using the button located at the top right, next to the close button.</p></object>`;
         } else {
-            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/documentation-4.pdf" type="application/pdf">Couldn't load PDF. Check your browser version or try again.</object>`;
+            pdfRoot.innerHTML = `<object data="https://media.silasmoehler.com/bwinf/pdf/documentation-4.pdf" type="application/pdf"><p>Your browser does not support this view. Please open the PDF externally using the button located at the top right, next to the close button.</p></object>`;
         };
     };
     if (!contentRoot.classList.contains('hidden')) {
