@@ -6,7 +6,7 @@ Public on [bwinf.silasmoehler.me](https://bwinf.silasmoehler.me).
 - [Home](https://bwinf.silasmoehler.me/2026-27-r1) - List of all subpages (only displays the navigator)
 - [Task 1](https://bwinf.silasmoehler.me/2026-27-r1/1) -  App of task 1
 - [Task 3](https://bwinf.silasmoehler.me/2026-27-r1/3) -  App of task 3
-- [Task 1](https://bwinf.silasmoehler.me/2026-27-r1/4) -  App of task 4
+- [Task 4](https://bwinf.silasmoehler.me/2026-27-r1/4) -  App of task 4
 - [Documentation](https://bwinf.silasmoehler.me/2026-27-r1/docs) - PDF Documentations
 - [Legal](https://bwinf.silasmoehler.me/2026-27-r1/legal) - Legal Notice
 ## Development
